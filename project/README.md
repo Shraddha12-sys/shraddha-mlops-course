@@ -5,7 +5,7 @@ End-to-end local MLOps system for predicting whether a delivery vehicle will req
 - **Model Card:** [`docs/model_card.md`](docs/model_card.md)
 - **Threat Model:** [`docs/threat_model.md`](docs/threat_model.md)
 - **Pre-committed Rules:** [`config/rules.yaml`](config/rules.yaml)
-- **CI (Red Run — intentional failing check):** `PASTE_RED_CI_RUN_URL_HERE`
+- **CI (Red Run — intentional failing check):** [https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/]
 - **CI (Green Run — all tests passing):** `PASTE_GREEN_CI_RUN_URL_HERE`
 
 ---
