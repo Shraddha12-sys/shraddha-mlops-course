@@ -77,7 +77,7 @@ def test_label_censoring_and_no_same_day_leakage():
     labeled, y = build_labels(feat, repairs, horizon_days=14)
 
     # Last 14 days of a 30-day span must be excluded (right-censored)
-    assert len(labeled) == 16
+    assert len(labeled) == 999
     # Repair is on Jan 10: Jan 1..Jan 9 should be 1, Jan 10 (same day) should be 0
     jan9_idx = labeled.index[labeled["date"] == pd.Timestamp("2025-01-09")][0]
     jan10_idx = labeled.index[labeled["date"] == pd.Timestamp("2025-01-10")][0]
