@@ -1,0 +1,70 @@
+pii_columns:
+  - driver_name
+
+vehicles:
+  required_columns:
+    - vehicle_id
+    - vehicle_type
+    - make
+    - model_year
+    - depot
+    - fuel_type
+  primary_key: ["vehicle_id"]
+  ranges:
+    model_year: [1995, 2026]
+
+telemetry:
+  required_columns:
+    - date
+    - vehicle_id
+    - driver_id
+    - driver_name
+    - odometer_km
+    - km_today
+    - engine_hours_today
+    - idle_min
+    - avg_speed_kmh
+    - harsh_brake_count
+    - harsh_accel_count
+    - max_engine_temp_c
+    - min_oil_pressure_kpa
+    - min_battery_v
+    - min_tire_pressure_kpa
+    - fuel_l_per_100km
+    - active_fault_codes
+    - cargo_load_pct
+    - ambient_temp_c
+    - last_service_date
+    - last_service_odometer_km
+  primary_key: ["vehicle_id", "date"]
+  ranges:
+    odometer_km: [0, 2000000]
+    km_today: [0, 2000]
+    engine_hours_today: [0, 24]
+    idle_min: [0, 1440]
+    avg_speed_kmh: [0, 180]
+    harsh_brake_count: [0, 500]
+    harsh_accel_count: [0, 500]
+    max_engine_temp_c: [-40, 160]
+    min_oil_pressure_kpa: [0, 1000]
+    min_battery_v: [6, 32]
+    min_tire_pressure_kpa: [0, 1200]
+    fuel_l_per_100km: [0, 150]
+    active_fault_codes: [0, 100]
+    cargo_load_pct: [0, 120]
+    ambient_temp_c: [-60, 65]
+
+repairs:
+  required_columns:
+    - repair_id
+    - vehicle_id
+    - repair_date
+    - repair_type
+    - planned
+    - cost_usd
+    - downtime_days
+  primary_key: ["repair_id"]
+  allowed_planned: ["Y", "N"]
+  ranges:
+    cost_usd: [0, 200000]
+    downtime_days: [0, 365]

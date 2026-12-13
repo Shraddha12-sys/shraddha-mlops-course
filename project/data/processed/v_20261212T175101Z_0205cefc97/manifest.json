@@ -1,0 +1,55 @@
+{
+  "version_id": "v_20261212T175101Z_0205cefc97",
+  "created_at_utc": "20261212T175101Z",
+  "data_sha256_prefix": "0205cefc97",
+  "validation_reports": [
+    {
+      "table": "vehicles",
+      "rows_in": 200,
+      "rows_out": 200,
+      "duplicates_removed": 0,
+      "out_of_range_nullified": {},
+      "missing_counts": {}
+    },
+    {
+      "table": "telemetry",
+      "rows_in": 52353,
+      "rows_out": 50238,
+      "duplicates_removed": 2115,
+      "out_of_range_nullified": {
+        "km_today": 145,
+        "engine_hours_today": 1,
+        "max_engine_temp_c": 228,
+        "min_oil_pressure_kpa": 113,
+        "min_battery_v": 106,
+        "fuel_l_per_100km": 124
+      },
+      "missing_counts": {
+        "km_today": 145,
+        "engine_hours_today": 1,
+        "max_engine_temp_c": 1268,
+        "min_oil_pressure_kpa": 1164,
+        "min_battery_v": 1317,
+        "min_tire_pressure_kpa": 1030,
+        "fuel_l_per_100km": 1641,
+        "last_service_date": 70
+      }
+    },
+    {
+      "table": "repairs",
+      "rows_in": 1157,
+      "rows_out": 1157,
+      "duplicates_removed": 0,
+      "out_of_range_nullified": {},
+      "missing_counts": {
+        "cost_usd": 22
+      }
+    },
+    {
+      "remediation_actions": [
+        "Converted max_engine_temp_f -> max_engine_temp_c ((F - 32) * 5/9)",
+        "Dropped unexpected column: firmware_version"
+      ]
+    }
+  ]
+}

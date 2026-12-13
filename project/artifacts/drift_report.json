@@ -1,0 +1,327 @@
+[
+  {
+    "batch": "2025-07",
+    "rows": 4474,
+    "drifted_features_psi": [
+      "max_engine_temp_c",
+      "ambient_temp_c",
+      "temp_7d_mean"
+    ],
+    "missing_rate_alerts": [],
+    "alert_triggered": true,
+    "recommended_action": "retrain_and_evaluate_candidate",
+    "top_psi_features": [
+      {
+        "feature": "ambient_temp_c",
+        "psi": 3.5499,
+        "ks_stat": 0.5719,
+        "ks_p_value": 0.0,
+        "missing_delta": 0.0,
+        "psi_alert": true
+      },
+      {
+        "feature": "temp_7d_mean",
+        "psi": 2.1905,
+        "ks_stat": 0.4336,
+        "ks_p_value": 0.0,
+        "missing_delta": -0.0001,
+        "psi_alert": true
+      },
+      {
+        "feature": "max_engine_temp_c",
+        "psi": 0.7054,
+        "ks_stat": 0.32,
+        "ks_p_value": 0.0,
+        "missing_delta": -0.0008,
+        "psi_alert": true
+      },
+      {
+        "feature": "days_since_service",
+        "psi": 0.0668,
+        "ks_stat": 0.0935,
+        "ks_p_value": 0.0,
+        "missing_delta": -0.0004,
+        "psi_alert": false
+      },
+      {
+        "feature": "odometer_km",
+        "psi": 0.0606,
+        "ks_stat": 0.0544,
+        "ks_p_value": 0.0,
+        "missing_delta": 0.0,
+        "psi_alert": false
+      }
+    ]
+  },
+  {
+    "batch": "2025-08",
+    "rows": 4367,
+    "drifted_features_psi": [
+      "max_engine_temp_c",
+      "ambient_temp_c",
+      "temp_7d_mean"
+    ],
+    "missing_rate_alerts": [],
+    "alert_triggered": true,
+    "recommended_action": "retrain_and_evaluate_candidate",
+    "top_psi_features": [
+      {
+        "feature": "ambient_temp_c",
+        "psi": 2.5675,
+        "ks_stat": 0.5384,
+        "ks_p_value": 0.0,
+        "missing_delta": 0.0,
+        "psi_alert": true
+      },
+      {
+        "feature": "temp_7d_mean",
+        "psi": 1.316,
+        "ks_stat": 0.3973,
+        "ks_p_value": 0.0,
+        "missing_delta": -0.0001,
+        "psi_alert": true
+      },
+      {
+        "feature": "max_engine_temp_c",
+        "psi": 0.5267,
+        "ks_stat": 0.2808,
+        "ks_p_value": 0.0,
+        "missing_delta": -0.0016,
+        "psi_alert": true
+      },
+      {
+        "feature": "odometer_km",
+        "psi": 0.0998,
+        "ks_stat": 0.0653,
+        "ks_p_value": 0.0,
+        "missing_delta": 0.0,
+        "psi_alert": false
+      },
+      {
+        "feature": "days_since_service",
+        "psi": 0.0564,
+        "ks_stat": 0.0667,
+        "ks_p_value": 0.0,
+        "missing_delta": 0.0001,
+        "psi_alert": false
+      }
+    ]
+  },
+  {
+    "batch": "2025-09",
+    "rows": 4339,
+    "drifted_features_psi": [
+      "max_engine_temp_c",
+      "ambient_temp_c",
+      "temp_7d_mean"
+    ],
+    "missing_rate_alerts": [],
+    "alert_triggered": true,
+    "recommended_action": "retrain_and_evaluate_candidate",
+    "top_psi_features": [
+      {
+        "feature": "ambient_temp_c",
+        "psi": 2.1585,
+        "ks_stat": 0.419,
+        "ks_p_value": 0.0,
+        "missing_delta": 0.0,
+        "psi_alert": true
+      },
+      {
+        "feature": "temp_7d_mean",
+        "psi": 1.031,
+        "ks_stat": 0.3444,
+        "ks_p_value": 0.0,
+        "missing_delta": -0.0004,
+        "psi_alert": true
+      },
+      {
+        "feature": "max_engine_temp_c",
+        "psi": 0.4068,
+        "ks_stat": 0.2474,
+        "ks_p_value": 0.0,
+        "missing_delta": -0.0009,
+        "psi_alert": true
+      },
+      {
+        "feature": "odometer_km",
+        "psi": 0.1587,
+        "ks_stat": 0.0763,
+        "ks_p_value": 0.0,
+        "missing_delta": 0.0,
+        "psi_alert": false
+      },
+      {
+        "feature": "days_since_service",
+        "psi": 0.0295,
+        "ks_stat": 0.0389,
+        "ks_p_value": 2.6e-05,
+        "missing_delta": 0.0004,
+        "psi_alert": false
+      }
+    ]
+  },
+  {
+    "batch": "2025-10",
+    "rows": 2997,
+    "drifted_features_psi": [
+      "ambient_temp_c",
+      "temp_7d_mean"
+    ],
+    "missing_rate_alerts": [],
+    "alert_triggered": false,
+    "recommended_action": "keep_champion",
+    "top_psi_features": [
+      {
+        "feature": "ambient_temp_c",
+        "psi": 0.5386,
+        "ks_stat": 0.1794,
+        "ks_p_value": 0.0,
+        "missing_delta": 0.0,
+        "psi_alert": true
+      },
+      {
+        "feature": "temp_7d_mean",
+        "psi": 0.2515,
+        "ks_stat": 0.2014,
+        "ks_p_value": 0.0,
+        "missing_delta": -0.0004,
+        "psi_alert": true
+      },
+      {
+        "feature": "odometer_km",
+        "psi": 0.2099,
+        "ks_stat": 0.0843,
+        "ks_p_value": 0.0,
+        "missing_delta": 0.0,
+        "psi_alert": false
+      },
+      {
+        "feature": "max_engine_temp_c",
+        "psi": 0.0637,
+        "ks_stat": 0.1104,
+        "ks_p_value": 0.0,
+        "missing_delta": 0.0025,
+        "psi_alert": false
+      },
+      {
+        "feature": "km_since_service",
+        "psi": 0.0465,
+        "ks_stat": 0.0925,
+        "ks_p_value": 0.0,
+        "missing_delta": 0.0,
+        "psi_alert": false
+      }
+    ]
+  },
+  {
+    "batch": "2025-11",
+    "rows": 4035,
+    "drifted_features_psi": [
+      "km_today",
+      "cargo_load_pct",
+      "ambient_temp_c",
+      "harsh_brake_7d_sum"
+    ],
+    "missing_rate_alerts": [],
+    "alert_triggered": true,
+    "recommended_action": "retrain_and_evaluate_candidate",
+    "top_psi_features": [
+      {
+        "feature": "cargo_load_pct",
+        "psi": 1.9438,
+        "ks_stat": 0.355,
+        "ks_p_value": 0.0,
+        "missing_delta": 0.0,
+        "psi_alert": true
+      },
+      {
+        "feature": "ambient_temp_c",
+        "psi": 0.5778,
+        "ks_stat": 0.2,
+        "ks_p_value": 0.0,
+        "missing_delta": 0.0,
+        "psi_alert": true
+      },
+      {
+        "feature": "harsh_brake_7d_sum",
+        "psi": 0.4716,
+        "ks_stat": 0.2756,
+        "ks_p_value": 0.0,
+        "missing_delta": 0.0,
+        "psi_alert": true
+      },
+      {
+        "feature": "km_today",
+        "psi": 0.3005,
+        "ks_stat": 0.2233,
+        "ks_p_value": 0.0,
+        "missing_delta": -0.0013,
+        "psi_alert": true
+      },
+      {
+        "feature": "engine_hours_today",
+        "psi": 0.2297,
+        "ks_stat": 0.2003,
+        "ks_p_value": 0.0,
+        "missing_delta": 0.0,
+        "psi_alert": false
+      }
+    ]
+  },
+  {
+    "batch": "2025-12",
+    "rows": 4371,
+    "drifted_features_psi": [
+      "km_today",
+      "cargo_load_pct",
+      "ambient_temp_c",
+      "harsh_brake_7d_sum"
+    ],
+    "missing_rate_alerts": [],
+    "alert_triggered": true,
+    "recommended_action": "retrain_and_evaluate_candidate",
+    "top_psi_features": [
+      {
+        "feature": "ambient_temp_c",
+        "psi": 1.9418,
+        "ks_stat": 0.3475,
+        "ks_p_value": 0.0,
+        "missing_delta": 0.0,
+        "psi_alert": true
+      },
+      {
+        "feature": "cargo_load_pct",
+        "psi": 1.9116,
+        "ks_stat": 0.3541,
+        "ks_p_value": 0.0,
+        "missing_delta": 0.0,
+        "psi_alert": true
+      },
+      {
+        "feature": "harsh_brake_7d_sum",
+        "psi": 0.6204,
+        "ks_stat": 0.3098,
+        "ks_p_value": 0.0,
+        "missing_delta": 0.0,
+        "psi_alert": true
+      },
+      {
+        "feature": "km_today",
+        "psi": 0.2705,
+        "ks_stat": 0.2125,
+        "ks_p_value": 0.0,
+        "missing_delta": -0.0006,
+        "psi_alert": true
+      },
+      {
+        "feature": "odometer_km",
+        "psi": 0.2433,
+        "ks_stat": 0.1054,
+        "ks_p_value": 0.0,
+        "missing_delta": 0.0,
+        "psi_alert": false
+      }
+    ]
+  }
+]

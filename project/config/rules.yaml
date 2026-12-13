@@ -1,0 +1,30 @@
+# Pre-committed evaluation, promotion, and drift rules
+# Requirement 5 & Requirement 9
+
+target:
+  horizon_days: 14
+  unplanned_flag: "N"
+
+evaluation:
+  primary_metric: "roc_auc"
+  secondary_metrics:
+    - "average_precision"
+    - "f1"
+  cv_strategy: "time_series_or_repeated_stratified"
+  n_splits: 5
+  n_repeats: 3
+  random_state: 42
+
+promotion_rule:
+  min_primary_metric_gain: 0.01
+  max_secondary_metric_drop: 0.02
+  require_paired_significance: true
+  significance_alpha: 0.05
+
+drift_alerts:
+  ks_p_value_threshold: 0.01
+  psi_warning_threshold: 0.15
+  psi_alert_threshold: 0.25
+  min_drifted_features_to_alert: 3
+  max_missing_rate_increase: 0.05
+  schema_change_action: "fail_loudly"
